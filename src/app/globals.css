@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Fredoka:wght@400;500;600;700&display=swap");
+
+:root {
+  --snoopy-cream: #fff8e7;
+  --snoopy-yellow: #ffe566;
+  --snoopy-red: #e85d4c;
+  --snoopy-black: #1a1a1a;
+  --cursor-url: url("/cursor-snoopy.svg") 8 4, auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-snoopy-cream text-snoopy-black font-comic antialiased;
+  cursor: var(--cursor-url);
+}
+
+a,
+button,
+[role="button"],
+input[type="submit"],
+label[for] {
+  cursor: var(--cursor-url);
+}
+
+input,
+textarea,
+select,
+[contenteditable="true"] {
+  cursor: text;
+}
+
+@layer components {
+  .comic-border {
+    @apply border-2 border-snoopy-black rounded-2xl;
+  }
+
+  .comic-card {
+    @apply comic-border bg-white shadow-comic transition-all duration-300;
+  }
+
+  .comic-card:hover {
+    @apply -translate-y-1 shadow-[6px_6px_0px_0px_rgba(26,26,26,0.9)];
+  }
+
+  .comic-btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 font-display font-semibold
+      comic-border shadow-comic transition-all duration-200 active:translate-x-0.5 active:translate-y-0.5 active:shadow-comic-sm;
+  }
+
+  .comic-btn-primary {
+    @apply comic-btn bg-snoopy-yellow hover:bg-snoopy-yellow-soft;
+  }
+
+  .comic-btn-secondary {
+    @apply comic-btn bg-white hover:bg-snoopy-pastel-blue;
+  }
+
+  .comic-btn-danger {
+    @apply comic-btn bg-snoopy-red-soft hover:bg-snoopy-red text-white;
+  }
+
+  .comic-input {
+    @apply w-full px-4 py-2.5 comic-border bg-white font-comic
+      focus:outline-none focus:ring-2 focus:ring-snoopy-yellow focus:border-snoopy-black;
+  }
+
+  .speech-bubble {
+    @apply relative comic-border bg-white p-4 rounded-3xl;
+  }
+
+  .speech-bubble::after {
+    content: "";
+    @apply absolute -bottom-3 left-8 w-0 h-0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 12px solid #1a1a1a;
+  }
+
+  .speech-bubble::before {
+    content: "";
+    @apply absolute -bottom-2 left-[34px] w-0 h-0 z-10;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid white;
+  }
+
+  .prose-snoopy h1 {
+    @apply text-3xl font-display font-bold mb-4;
+  }
+
+  .prose-snoopy h2 {
+    @apply text-2xl font-display font-bold mb-3 mt-6;
+  }
+
+  .prose-snoopy h3 {
+    @apply text-xl font-display font-semibold mb-2 mt-4;
+  }
+
+  .prose-snoopy p {
+    @apply mb-4 leading-relaxed;
+  }
+
+  .prose-snoopy ul {
+    @apply list-disc pl-6 mb-4;
+  }
+
+  .prose-snoopy ol {
+    @apply list-decimal pl-6 mb-4;
+  }
+
+  .prose-snoopy blockquote {
+    @apply border-l-4 border-snoopy-yellow pl-4 italic my-4 text-gray-700;
+  }
+
+  .prose-snoopy a {
+    @apply text-snoopy-red underline hover:no-underline;
+  }
+
+  .prose-snoopy img {
+    @apply rounded-xl my-4 max-w-full h-auto comic-border;
+  }
+
+  .prose-snoopy strong {
+    @apply font-bold;
+  }
+
+  .prose-snoopy em {
+    @apply italic;
+  }
+}
+
+.cloud-bg {
+  background-image: radial-gradient(ellipse at 20% 50%, rgba(255, 229, 102, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(184, 212, 227, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(245, 198, 214, 0.15) 0%, transparent 50%);
+}
+
+.paw-trail {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23FFE566' opacity='0.3'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4'/%3E%3Cellipse cx='6' cy='10' rx='2.5' ry='3'/%3E%3Cellipse cx='12' cy='8' rx='2.5' ry='3'/%3E%3Cellipse cx='18' cy='10' rx='2.5' ry='3'/%3E%3C/svg%3E");
+  background-size: 40px 40px;
+}
+
+.skeleton {
+  @apply animate-pulse bg-snoopy-pastel-lavender rounded;
+}

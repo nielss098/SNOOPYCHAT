@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" fill="none">
+  <rect width="1400" height="520" fill="#FFFDF7"/>
+  <circle cx="220" cy="120" r="120" fill="#FFE79A"/>
+  <circle cx="1110" cy="210" r="150" fill="#D9F0FF"/>
+  <circle cx="1020" cy="420" r="120" fill="#FFD1CF"/>
+  <path d="M0 390c170-72 287 54 456 0s302-20 458 30 324-120 486-30v130H0V390Z" fill="#FFE79A"/>
+  <g transform="translate(520 135)">
+    <rect x="0" y="80" width="330" height="145" rx="72" fill="#FFFDF7" stroke="#141414" stroke-width="10"/>
+    <circle cx="245" cy="64" r="54" fill="#FFFDF7" stroke="#141414" stroke-width="10"/>
+    <path d="M191 68c-60-64 46-116 72-39 15 43-7 77-30 91" fill="#141414"/>
+    <circle cx="268" cy="55" r="8" fill="#141414"/>
+    <ellipse cx="284" cy="79" rx="24" ry="17" fill="#141414"/>
+    <path d="M280 112c18 16 48 13 62-5" stroke="#141414" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="108" y="160" font-family="Arial Rounded MT Bold, Trebuchet MS, sans-serif" font-size="78" font-weight="900" fill="#141414">SNOOPYCHAT</text>
+  <text x="112" y="225" font-family="Trebuchet MS, sans-serif" font-size="31" font-weight="700" fill="#141414">posts, comentarios e pensamentos confortaveis</text>
+</svg>
